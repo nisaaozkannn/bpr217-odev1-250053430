@@ -8,7 +8,7 @@ Dönem: 2026-2027 Güz
 Öğrenci Adı Soyadı: Hayriye Nisa Özkan
 Öğrenci No: 250053430
 Program: Bilgisayar Programcılığı
-GitHub Kullanıcı Adı: nisaaaozkannnn
-GitHub Repo Linki: https://github.com/nisaaaozkannnn/bpr217-odev1-250053430
+GitHub Kullanıcı Adı: nisaaozkannn
+GitHub Repo Linki: https://github.com/nisaaozkannn/bpr217-odev1-250053430
 
 Projeyi IntelliJ IDEA ile açıp `src/Main.java` dosyasını çalıştırarak programı başlatabilirsiniz.

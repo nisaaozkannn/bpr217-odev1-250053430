@@ -32,8 +32,5 @@ public class Main {
         System.out.println("Rez 1 Toplam Ucret: " + rez1.toplamUcret());
         System.out.println("Rez 2 Toplam Ucret: " + rez2.toplamUcret());
 
-        // Rapor icin hatali deneme satirlari (tek tek acip ciktiyi aldiktan sonra tekrar yorum satirina al):
-        // Misafir hataliMisafir = new Misafir("Ali", "Yilmaz", "123456789012");
-        // Rezervasyon hataliRez = new Rezervasyon(misafir1, oda101, 3, 2);
     }
 }
